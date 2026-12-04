@@ -654,7 +654,7 @@ export const DoubleHeader: React.FC<DoubleHeaderProps> = ({
             </div>
             <div className="mt-[14px] space-y-[12px] text-[14px] leading-relaxed">
               <p className="font-semibold text-[#0f172a] dark:text-white">
-                Lancement de l’abonnement payant le 7 mai au tarif de 15 € / an par application, tarif unique.
+                Début de l’abonnement payant le  7 mai 2027 au tarif de 15 € / an par application, tarif unique.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-[10px] pt-[4px]">
                 <div className="p-[14px] rounded-[12px] bg-[#f8fafc] dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-[#334155]">
