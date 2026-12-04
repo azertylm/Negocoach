@@ -627,7 +627,7 @@ export const DoubleHeader: React.FC<DoubleHeaderProps> = ({
         </div>
       )}
 
-      {/* MODALE : Abonnement (7 mai — 15 € / 40 €) */}
+      {/* MODALE : Abonnement (7 mai — 15 € / an par application) */}
       {activeModal === 'subscription' && (
         <div
           role="dialog"
@@ -654,8 +654,7 @@ export const DoubleHeader: React.FC<DoubleHeaderProps> = ({
             </div>
             <div className="mt-[14px] space-y-[12px] text-[14px] leading-relaxed">
               <p className="font-semibold text-[#0f172a] dark:text-white">
-                Lancement de l’abonnement payant le 7 mai au tarif de 15 € / an pour une appli, ou
-                40 € / an pour toutes les applis.
+                Lancement de l’abonnement payant le 7 mai au tarif de 15 € / an par application, tarif unique.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-[10px] pt-[4px]">
                 <div className="p-[14px] rounded-[12px] bg-[#f8fafc] dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-[#334155]">
@@ -665,17 +664,6 @@ export const DoubleHeader: React.FC<DoubleHeaderProps> = ({
                   </div>
                   <p className="text-[12.5px] text-[#64748b] dark:text-[#94a3b8] mt-[4px]">
                     Accès complet à 1 application au choix pendant 12 mois.
-                  </p>
-                </div>
-                <div className="p-[14px] rounded-[12px] bg-amber-500/10 border border-[#f59e0b]">
-                  <div className="text-[12px] font-semibold text-amber-600 dark:text-amber-400">
-                    Pass Intégral Suite
-                  </div>
-                  <div className="text-[22px] font-bold text-[#0f172a] dark:text-white mt-[2px]">
-                    40 € <span className="text-[13px] font-normal">/ an</span>
-                  </div>
-                  <p className="text-[12.5px] text-[#64748b] dark:text-[#94a3b8] mt-[4px]">
-                    Accès illimité aux 15 applications web & mobiles Alphabette.
                   </p>
                 </div>
               </div>
