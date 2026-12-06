@@ -22,7 +22,7 @@ import {
   X,
   Trash2,
 } from 'lucide-react';
-import { DoubleHeader } from './components/DoubleHeader';
+
 import {
   SCENARIOS,
   PERSONAS,
@@ -604,18 +604,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
-      {/* RÈGLE OBLIGATOIRE : Double Barre Alphabette (Style Info Perso) */}
-      <DoubleHeader
-        isDark={isDark}
-        onToggleDark={() => setIsDark((prev) => !prev)}
-        isBigMode={isBigMode}
-        onToggleBigMode={() => setIsBigMode((prev) => !prev)}
-        isSimpleMode={isSimpleMode}
-        onToggleSimpleMode={() => setIsSimpleMode((prev) => !prev)}
-        showBackButton={phase !== 'setup'}
-        onBackToHome={() => setPhase('setup')}
-        getReadableContent={getReadablePageContent}
-      />
+
 
       {/* CORPS PRINCIPAL — Isolé pour le mode BIG */}
       <main
