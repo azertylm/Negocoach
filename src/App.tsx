@@ -87,6 +87,14 @@ export default function App() {
 
   // Active negotiation state
   const [phase, setPhase] = useState<AppPhase>('setup');
+
+  // Bouton « retour à l'accueil » de la barre officielle Alphabette
+  useEffect(() => {
+    const barre = (window as unknown as { alphabetteBarre?: { retour?: (fn: (() => void) | null) => void } }).alphabetteBarre;
+    barre?.retour?.(phase !== 'setup' ? () => setPhase('setup') : null);
+    return () => barre?.retour?.(null);
+  }, [phase]);
+
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [currentTurn, setCurrentTurn] = useState<number>(1);
   const [receptivity, setReceptivity] = useState<number>(36);
